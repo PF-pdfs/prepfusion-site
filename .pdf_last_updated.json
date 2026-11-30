@@ -4,8 +4,8 @@
     "hash": "c402da962327"
   },
   "Aptitude/Solutions/apti_solutions.pdf": {
-    "date": "2026-11-23",
-    "hash": "f393a9e2bf2f"
+    "date": "2026-11-30",
+    "hash": "07ef8f99a858"
   },
   "Maths/Questions/PrepFusion_Engineering_Mathematics.pdf": {
     "date": "2026-11-23",
@@ -44,52 +44,52 @@
     "hash": "321fc9e6558c"
   },
   "NexusX/Questions/nexusx_v1.pdf": {
-    "date": "2026-11-25",
-    "hash": "514d766f0e92"
+    "date": "2026-11-30",
+    "hash": "c0ea05e123dc"
   },
   "NexusX/Questions/nexusx_v2.pdf": {
-    "date": "2026-11-23",
-    "hash": "62a961fa5c76"
+    "date": "2026-11-30",
+    "hash": "212c56b343d5"
   },
   "NexusX/Solutions/nexusx_analog_ec_solutions.pdf": {
-    "date": "2026-11-23",
-    "hash": "8dfd90227c16"
+    "date": "2026-11-30",
+    "hash": "4fa4c2765ff5"
   },
   "NexusX/Solutions/nexusx_analog_ee_solutions.pdf": {
     "date": "2026-11-23",
     "hash": "dee259a0ec0f"
   },
   "NexusX/Solutions/nexusx_analog_in_solutions.pdf": {
-    "date": "2026-11-23",
-    "hash": "e6904b81209b"
+    "date": "2026-11-30",
+    "hash": "45211537a2ac"
   },
   "NexusX/Solutions/nexusx_control_ee_solutions.pdf": {
-    "date": "2026-11-23",
-    "hash": "2ee63807f7d0"
+    "date": "2026-11-30",
+    "hash": "c47d1cc33a2a"
   },
   "NexusX/Solutions/nexusx_control_in_solutions.pdf": {
     "date": "2026-11-23",
     "hash": "5bcbbccd6162"
   },
   "NexusX/Solutions/nexusx_control_systems_ec_solutions.pdf": {
-    "date": "2026-11-23",
-    "hash": "685b1d99fae7"
+    "date": "2026-11-30",
+    "hash": "e27426b0e41e"
   },
   "NexusX/Solutions/nexusx_digital_ec_solutions.pdf": {
     "date": "2026-11-25",
     "hash": "06a799a33c84"
   },
   "NexusX/Solutions/nexusx_digital_ee_solutions.pdf": {
-    "date": "2026-11-16",
-    "hash": "bea19ab0dfcf"
+    "date": "2026-11-30",
+    "hash": "48046b2d17d0"
   },
   "NexusX/Solutions/nexusx_digital_in_solutions.pdf": {
-    "date": "2026-11-23",
-    "hash": "d709f22673d2"
+    "date": "2026-11-30",
+    "hash": "f1234103234b"
   },
   "NexusX/Solutions/nexusx_gate_ec_nw_sol.pdf": {
-    "date": "2026-11-23",
-    "hash": "65448df1ed53"
+    "date": "2026-11-30",
+    "hash": "aa26edc3c715"
   },
   "NexusX/Solutions/nexusx_network_theory_ee_solutions.pdf": {
     "date": "2026-11-23",
@@ -108,12 +108,12 @@
     "hash": "b31dce5104b4"
   },
   "NexusX/Solutions/nexusx_signals_in_solutions.pdf": {
-    "date": "2026-11-23",
-    "hash": "8475e18560ed"
+    "date": "2026-11-30",
+    "hash": "0ef7208992da"
   },
   "PowerX/Questions/powerx.pdf": {
-    "date": "2026-11-23",
-    "hash": "d3f7a9d5e2ce"
+    "date": "2026-11-30",
+    "hash": "067a84dddbef"
   },
   "PowerX/Solutions/powerx_emft_ee_solutions.pdf": {
     "date": "2026-11-23",
@@ -124,8 +124,8 @@
     "hash": "bf1f06475992"
   },
   "PowerX/Solutions/powerx_machines_ee_solutions.pdf": {
-    "date": "2026-11-23",
-    "hash": "b6c3a521c6ec"
+    "date": "2026-11-30",
+    "hash": "b7fe8ab2e7b2"
   },
   "PowerX/Solutions/powerx_machines_in_solutions.pdf": {
     "date": "2026-11-23",
@@ -140,20 +140,20 @@
     "hash": "dc800b20c965"
   },
   "PowerX/Solutions/powerx_power_systems_ee_solutions.pdf": {
-    "date": "2026-11-23",
-    "hash": "efbdaaba70f8"
+    "date": "2026-11-30",
+    "hash": "ddf87e70831f"
   },
   "SiliconX/Questions/siliconx.pdf": {
-    "date": "2026-11-23",
-    "hash": "f4ca5db57648"
+    "date": "2026-11-30",
+    "hash": "785d7ec38804"
   },
   "SiliconX/Solutions/siliconx_communications_ec_solutions.pdf": {
-    "date": "2026-11-23",
-    "hash": "60bf34e7b519"
+    "date": "2026-11-30",
+    "hash": "044af7b22e6c"
   },
   "SiliconX/Solutions/siliconx_edc_ec_solutions.pdf": {
-    "date": "2026-11-23",
-    "hash": "8bbf38c6bfd6"
+    "date": "2026-11-30",
+    "hash": "f11d65e6dbd7"
   },
   "SiliconX/Solutions/siliconx_emft_ec_solutions.pdf": {
     "date": "2026-11-23",
