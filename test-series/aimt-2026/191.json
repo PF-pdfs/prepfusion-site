@@ -1,0 +1,408 @@
+{
+  "testId": 191,
+  "series": "aimt-2026",
+  "title": "ConceptX",
+  "branch": "EC/EE/IN",
+  "questions": [
+    {
+      "n": 1,
+      "section": "ConceptX",
+      "marks": 2,
+      "type": "MSQ",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 2,
+      "section": "ConceptX",
+      "marks": 2,
+      "type": "MSQ",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 3,
+      "section": "ConceptX",
+      "marks": 2,
+      "type": "MSQ",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 4,
+      "section": "ConceptX",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 5,
+      "section": "ConceptX",
+      "marks": 2,
+      "type": "NAT",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 6,
+      "section": "ConceptX",
+      "marks": 2,
+      "type": "MSQ",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 7,
+      "section": "ConceptX",
+      "marks": 2,
+      "type": "MSQ",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 8,
+      "section": "ConceptX",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 9,
+      "section": "ConceptX",
+      "marks": 2,
+      "type": "NAT",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 10,
+      "section": "ConceptX",
+      "marks": 2,
+      "type": "NAT",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 11,
+      "section": "ConceptX",
+      "marks": 2,
+      "type": "NAT",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 12,
+      "section": "ConceptX",
+      "marks": 2,
+      "type": "NAT",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 13,
+      "section": "ConceptX",
+      "marks": 2,
+      "type": "NAT",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 14,
+      "section": "ConceptX",
+      "marks": 2,
+      "type": "NAT",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 15,
+      "section": "ConceptX",
+      "marks": 2,
+      "type": "NAT",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 16,
+      "section": "ConceptX",
+      "marks": 2,
+      "type": "NAT",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 17,
+      "section": "ConceptX",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 18,
+      "section": "ConceptX",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 19,
+      "section": "ConceptX",
+      "marks": 2,
+      "type": "MSQ",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 20,
+      "section": "ConceptX",
+      "marks": 2,
+      "type": "MSQ",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 21,
+      "section": "ConceptX",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 22,
+      "section": "ConceptX",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 23,
+      "section": "ConceptX",
+      "marks": 2,
+      "type": "MSQ",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 24,
+      "section": "ConceptX",
+      "marks": 2,
+      "type": "NAT",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 25,
+      "section": "ConceptX",
+      "marks": 2,
+      "type": "NAT",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 26,
+      "section": "ConceptX",
+      "marks": 2,
+      "type": "NAT",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 27,
+      "section": "ConceptX",
+      "marks": 2,
+      "type": "NAT",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 28,
+      "section": "ConceptX",
+      "marks": 2,
+      "type": "NAT",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 29,
+      "section": "ConceptX",
+      "marks": 2,
+      "type": "NAT",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 30,
+      "section": "ConceptX",
+      "marks": 2,
+      "type": "NAT",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 31,
+      "section": "ConceptX",
+      "marks": 2,
+      "type": "NAT",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 32,
+      "section": "ConceptX",
+      "marks": 2,
+      "type": "NAT",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 33,
+      "section": "ConceptX",
+      "marks": 2,
+      "type": "NAT",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 34,
+      "section": "ConceptX",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 35,
+      "section": "ConceptX",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 36,
+      "section": "ConceptX",
+      "marks": 2,
+      "type": "NAT",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 37,
+      "section": "ConceptX",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 38,
+      "section": "ConceptX",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 39,
+      "section": "ConceptX",
+      "marks": 2,
+      "type": "NAT",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 40,
+      "section": "ConceptX",
+      "marks": 2,
+      "type": "NAT",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 41,
+      "section": "ConceptX",
+      "marks": 2,
+      "type": "NAT",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 42,
+      "section": "ConceptX",
+      "marks": 2,
+      "type": "NAT",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 43,
+      "section": "ConceptX",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 44,
+      "section": "ConceptX",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 45,
+      "section": "ConceptX",
+      "marks": 2,
+      "type": "NAT",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 46,
+      "section": "ConceptX",
+      "marks": 2,
+      "type": "NAT",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 47,
+      "section": "ConceptX",
+      "marks": 2,
+      "type": "NAT",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 48,
+      "section": "ConceptX",
+      "marks": 2,
+      "type": "MSQ",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 49,
+      "section": "ConceptX",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 50,
+      "section": "ConceptX",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": null
+    }
+  ]
+}

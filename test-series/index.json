@@ -1,0 +1,82 @@
+{
+  "series": [
+    {
+      "slug": "aimt-2027",
+      "title": "AIMT 2027",
+      "tests": [
+        {
+          "testId": 261,
+          "title": "ConceptX 2.0",
+          "branch": "EC/EE/IN"
+        },
+        {
+          "testId": 263,
+          "title": "IgniteX",
+          "branch": "EC/EE/IN"
+        }
+      ]
+    },
+    {
+      "slug": "aimt-2026",
+      "title": "AIMT 2026",
+      "tests": [
+        {
+          "testId": 191,
+          "title": "ConceptX",
+          "branch": "EC/EE/IN"
+        },
+        {
+          "testId": 224,
+          "title": "KillerX EC",
+          "branch": "EC"
+        },
+        {
+          "testId": 225,
+          "title": "KillerX EE",
+          "branch": "EE"
+        },
+        {
+          "testId": 239,
+          "title": "BoosterX EC",
+          "branch": "EC"
+        },
+        {
+          "testId": 240,
+          "title": "BoosterX EE",
+          "branch": "EE"
+        },
+        {
+          "testId": 244,
+          "title": "ReplicaX EC",
+          "branch": "EC"
+        },
+        {
+          "testId": 245,
+          "title": "ReplicaX EE",
+          "branch": "EE"
+        }
+      ]
+    },
+    {
+      "slug": "vlsi-2026",
+      "title": "VLSI Placement AIMTs",
+      "tests": [
+        {
+          "testId": 56,
+          "title": "Analog VLSI AIMT I",
+          "branch": "VLSI"
+        },
+        {
+          "testId": 59,
+          "title": "Analog VLSI AIMT II",
+          "branch": "VLSI"
+        },
+        {
+          "testId": 171,
+          "title": "Digital VLSI AIMT",
+          "branch": "VLSI"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,788 @@
+{
+  "testId": 245,
+  "series": "aimt-2026",
+  "title": "ReplicaX EE",
+  "branch": "EE",
+  "questions": [
+    {
+      "n": 1,
+      "section": "Aptitude",
+      "marks": 1,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 104,
+        "end": 198
+      }
+    },
+    {
+      "n": 2,
+      "section": "Aptitude",
+      "marks": 1,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 198,
+        "end": 298
+      }
+    },
+    {
+      "n": 3,
+      "section": "Aptitude",
+      "marks": 1,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 298,
+        "end": 550
+      }
+    },
+    {
+      "n": 4,
+      "section": "Aptitude",
+      "marks": 1,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 550,
+        "end": 979
+      }
+    },
+    {
+      "n": 5,
+      "section": "Aptitude",
+      "marks": 1,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 979,
+        "end": 1152
+      }
+    },
+    {
+      "n": 6,
+      "section": "Aptitude",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 1152,
+        "end": 1553
+      }
+    },
+    {
+      "n": 7,
+      "section": "Aptitude",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 1553,
+        "end": 2052
+      }
+    },
+    {
+      "n": 8,
+      "section": "Aptitude",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 2052,
+        "end": 2267
+      }
+    },
+    {
+      "n": 9,
+      "section": "Aptitude",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 2267,
+        "end": 2507
+      }
+    },
+    {
+      "n": 10,
+      "section": "Aptitude",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 2507,
+        "end": 2742
+      }
+    },
+    {
+      "n": 11,
+      "section": "Technical",
+      "marks": 2,
+      "type": "MSQ",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 2742,
+        "end": 3220
+      }
+    },
+    {
+      "n": 12,
+      "section": "Technical",
+      "marks": 1,
+      "type": "NAT",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 3220,
+        "end": 3454
+      }
+    },
+    {
+      "n": 13,
+      "section": "Technical",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 3454,
+        "end": 3729
+      }
+    },
+    {
+      "n": 14,
+      "section": "Technical",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 3729,
+        "end": 3960
+      }
+    },
+    {
+      "n": 15,
+      "section": "Technical",
+      "marks": 1,
+      "type": "NAT",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 3960,
+        "end": 4034
+      }
+    },
+    {
+      "n": 16,
+      "section": "Technical",
+      "marks": 1,
+      "type": "MSQ",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 4034,
+        "end": 4118
+      }
+    },
+    {
+      "n": 17,
+      "section": "Technical",
+      "marks": 1,
+      "type": "NAT",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 4118,
+        "end": 4272
+      }
+    },
+    {
+      "n": 18,
+      "section": "Technical",
+      "marks": 1,
+      "type": "MSQ",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 4272,
+        "end": 4338
+      }
+    },
+    {
+      "n": 19,
+      "section": "Technical",
+      "marks": 2,
+      "type": "NAT",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 4338,
+        "end": 4829
+      }
+    },
+    {
+      "n": 20,
+      "section": "Technical",
+      "marks": 1,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 4829,
+        "end": 5136
+      }
+    },
+    {
+      "n": 21,
+      "section": "Technical",
+      "marks": 1,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 5136,
+        "end": 5467
+      }
+    },
+    {
+      "n": 22,
+      "section": "Technical",
+      "marks": 1,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 5467,
+        "end": 6292
+      }
+    },
+    {
+      "n": 23,
+      "section": "Technical",
+      "marks": 1,
+      "type": "NAT",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 6292,
+        "end": 6717
+      }
+    },
+    {
+      "n": 24,
+      "section": "Technical",
+      "marks": 1,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 6717,
+        "end": 6850
+      }
+    },
+    {
+      "n": 25,
+      "section": "Technical",
+      "marks": 1,
+      "type": "NAT",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 6850,
+        "end": 6971
+      }
+    },
+    {
+      "n": 26,
+      "section": "Technical",
+      "marks": 1,
+      "type": "NAT",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 6971,
+        "end": 7066
+      }
+    },
+    {
+      "n": 27,
+      "section": "Technical",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 7066,
+        "end": 7378
+      }
+    },
+    {
+      "n": 28,
+      "section": "Technical",
+      "marks": 1,
+      "type": "NAT",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 7378,
+        "end": 7464
+      }
+    },
+    {
+      "n": 29,
+      "section": "Technical",
+      "marks": 1,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 7464,
+        "end": 7599
+      }
+    },
+    {
+      "n": 30,
+      "section": "Technical",
+      "marks": 2,
+      "type": "NAT",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 7599,
+        "end": 7697
+      }
+    },
+    {
+      "n": 31,
+      "section": "Technical",
+      "marks": 1,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 7697,
+        "end": 8157
+      }
+    },
+    {
+      "n": 32,
+      "section": "Technical",
+      "marks": 2,
+      "type": "NAT",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 8157,
+        "end": 8435
+      }
+    },
+    {
+      "n": 33,
+      "section": "Technical",
+      "marks": 2,
+      "type": "NAT",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 8435,
+        "end": 8827
+      }
+    },
+    {
+      "n": 34,
+      "section": "Technical",
+      "marks": 1,
+      "type": "MSQ",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 8827,
+        "end": 8985
+      }
+    },
+    {
+      "n": 35,
+      "section": "Technical",
+      "marks": 1,
+      "type": "MSQ",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 8985,
+        "end": 9181
+      }
+    },
+    {
+      "n": 36,
+      "section": "Technical",
+      "marks": 1,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 9181,
+        "end": 9362
+      }
+    },
+    {
+      "n": 37,
+      "section": "Technical",
+      "marks": 1,
+      "type": "NAT",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 9362,
+        "end": 9808
+      }
+    },
+    {
+      "n": 38,
+      "section": "Technical",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 9808,
+        "end": 9913
+      }
+    },
+    {
+      "n": 39,
+      "section": "Technical",
+      "marks": 1,
+      "type": "NAT",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 9913,
+        "end": 10189
+      }
+    },
+    {
+      "n": 40,
+      "section": "Technical",
+      "marks": 2,
+      "type": "NAT",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 10189,
+        "end": 10679
+      }
+    },
+    {
+      "n": 41,
+      "section": "Technical",
+      "marks": 1,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 10679,
+        "end": 10724
+      }
+    },
+    {
+      "n": 42,
+      "section": "Technical",
+      "marks": 2,
+      "type": "NAT",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 10724,
+        "end": 10875
+      }
+    },
+    {
+      "n": 43,
+      "section": "Technical",
+      "marks": 1,
+      "type": "NAT",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 10875,
+        "end": 11043
+      }
+    },
+    {
+      "n": 44,
+      "section": "Technical",
+      "marks": 2,
+      "type": "NAT",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 11043,
+        "end": 11532
+      }
+    },
+    {
+      "n": 45,
+      "section": "Technical",
+      "marks": 1,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 11532,
+        "end": 11803
+      }
+    },
+    {
+      "n": 46,
+      "section": "Technical",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 11803,
+        "end": 11981
+      }
+    },
+    {
+      "n": 47,
+      "section": "Technical",
+      "marks": 2,
+      "type": "NAT",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 11981,
+        "end": 12347
+      }
+    },
+    {
+      "n": 48,
+      "section": "Technical",
+      "marks": 2,
+      "type": "NAT",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 12347,
+        "end": 13142
+      }
+    },
+    {
+      "n": 49,
+      "section": "Technical",
+      "marks": 2,
+      "type": "NAT",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 13142,
+        "end": 13404
+      }
+    },
+    {
+      "n": 50,
+      "section": "Technical",
+      "marks": 2,
+      "type": "NAT",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 13404,
+        "end": 13724
+      }
+    },
+    {
+      "n": 51,
+      "section": "Technical",
+      "marks": 1,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 13724,
+        "end": 14293
+      }
+    },
+    {
+      "n": 52,
+      "section": "Technical",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 14293,
+        "end": 14455
+      }
+    },
+    {
+      "n": 53,
+      "section": "Technical",
+      "marks": 1,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 14455,
+        "end": 14604
+      }
+    },
+    {
+      "n": 54,
+      "section": "Technical",
+      "marks": 2,
+      "type": "NAT",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 14604,
+        "end": 14998
+      }
+    },
+    {
+      "n": 55,
+      "section": "Technical",
+      "marks": 2,
+      "type": "MSQ",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 14998,
+        "end": 15379
+      }
+    },
+    {
+      "n": 56,
+      "section": "Technical",
+      "marks": 2,
+      "type": "NAT",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 15379,
+        "end": 15580
+      }
+    },
+    {
+      "n": 57,
+      "section": "Technical",
+      "marks": 2,
+      "type": "NAT",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 15580,
+        "end": 17061
+      }
+    },
+    {
+      "n": 58,
+      "section": "Technical",
+      "marks": 2,
+      "type": "MSQ",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 17061,
+        "end": 17302
+      }
+    },
+    {
+      "n": 59,
+      "section": "Technical",
+      "marks": 2,
+      "type": "MSQ",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 17302,
+        "end": 17714
+      }
+    },
+    {
+      "n": 60,
+      "section": "Technical",
+      "marks": 2,
+      "type": "NAT",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 17714,
+        "end": 18182
+      }
+    },
+    {
+      "n": 61,
+      "section": "Technical",
+      "marks": 2,
+      "type": "NAT",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 18182,
+        "end": 18798
+      }
+    },
+    {
+      "n": 62,
+      "section": "Technical",
+      "marks": 2,
+      "type": "NAT",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 18798,
+        "end": 19223
+      }
+    },
+    {
+      "n": 63,
+      "section": "Technical",
+      "marks": 2,
+      "type": "NAT",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 19223,
+        "end": 19458
+      }
+    },
+    {
+      "n": 64,
+      "section": "Technical",
+      "marks": 2,
+      "type": "NAT",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 19458,
+        "end": 19959
+      }
+    },
+    {
+      "n": 65,
+      "section": "Technical",
+      "marks": 2,
+      "type": "MSQ",
+      "topic": "",
+      "video": {
+        "id": "IFJw0O8NtTg",
+        "start": 19959,
+        "end": 20287
+      }
+    }
+  ]
+}

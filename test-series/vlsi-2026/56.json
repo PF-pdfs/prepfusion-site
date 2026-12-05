@@ -1,0 +1,328 @@
+{
+  "testId": 56,
+  "series": "vlsi-2026",
+  "title": "Analog VLSI AIMT I",
+  "branch": "VLSI",
+  "questions": [
+    {
+      "n": 1,
+      "section": "Aptitude",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 2,
+      "section": "Aptitude",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 3,
+      "section": "Aptitude",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 4,
+      "section": "Aptitude",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 5,
+      "section": "Aptitude",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 6,
+      "section": "Aptitude",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 7,
+      "section": "Aptitude",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 8,
+      "section": "Aptitude",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 9,
+      "section": "Aptitude",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 10,
+      "section": "Aptitude",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 11,
+      "section": "Aptitude",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 12,
+      "section": "Aptitude",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 13,
+      "section": "Aptitude",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 14,
+      "section": "Aptitude",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 15,
+      "section": "Aptitude",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 16,
+      "section": "Aptitude",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 17,
+      "section": "Aptitude",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 18,
+      "section": "Aptitude",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 19,
+      "section": "Aptitude",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 20,
+      "section": "Aptitude",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 21,
+      "section": "Technical",
+      "marks": 3,
+      "type": "MCQ",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 22,
+      "section": "Technical",
+      "marks": 3,
+      "type": "MCQ",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 23,
+      "section": "Technical",
+      "marks": 3,
+      "type": "MCQ",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 24,
+      "section": "Technical",
+      "marks": 3,
+      "type": "MCQ",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 25,
+      "section": "Technical",
+      "marks": 3,
+      "type": "MCQ",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 26,
+      "section": "Technical",
+      "marks": 3,
+      "type": "MCQ",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 27,
+      "section": "Technical",
+      "marks": 3,
+      "type": "MCQ",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 28,
+      "section": "Technical",
+      "marks": 3,
+      "type": "MCQ",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 29,
+      "section": "Technical",
+      "marks": 3,
+      "type": "MCQ",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 30,
+      "section": "Technical",
+      "marks": 3,
+      "type": "MCQ",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 31,
+      "section": "Technical",
+      "marks": 3,
+      "type": "MCQ",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 32,
+      "section": "Technical",
+      "marks": 3,
+      "type": "MCQ",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 33,
+      "section": "Technical",
+      "marks": 3,
+      "type": "MCQ",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 34,
+      "section": "Technical",
+      "marks": 3,
+      "type": "MCQ",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 35,
+      "section": "Technical",
+      "marks": 3,
+      "type": "MCQ",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 36,
+      "section": "Technical",
+      "marks": 3,
+      "type": "MCQ",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 37,
+      "section": "Technical",
+      "marks": 3,
+      "type": "MCQ",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 38,
+      "section": "Technical",
+      "marks": 3,
+      "type": "MCQ",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 39,
+      "section": "Technical",
+      "marks": 3,
+      "type": "MCQ",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 40,
+      "section": "Technical",
+      "marks": 3,
+      "type": "MCQ",
+      "topic": "",
+      "video": null
+    }
+  ]
+}

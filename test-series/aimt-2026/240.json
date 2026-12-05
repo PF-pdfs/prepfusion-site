@@ -1,0 +1,780 @@
+{
+  "testId": 240,
+  "series": "aimt-2026",
+  "title": "BoosterX EE",
+  "branch": "EE",
+  "questions": [
+    {
+      "n": 1,
+      "section": "BoosterX",
+      "marks": 1,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "bxSvjbGkSvk",
+        "start": 109,
+        "end": 186
+      }
+    },
+    {
+      "n": 2,
+      "section": "BoosterX",
+      "marks": 1,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "bxSvjbGkSvk",
+        "start": 186,
+        "end": 237
+      }
+    },
+    {
+      "n": 3,
+      "section": "BoosterX",
+      "marks": 1,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "bxSvjbGkSvk",
+        "start": 237,
+        "end": 295
+      }
+    },
+    {
+      "n": 4,
+      "section": "BoosterX",
+      "marks": 1,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "bxSvjbGkSvk",
+        "start": 295,
+        "end": 532
+      }
+    },
+    {
+      "n": 5,
+      "section": "BoosterX",
+      "marks": 1,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "bxSvjbGkSvk",
+        "start": 532,
+        "end": 643
+      }
+    },
+    {
+      "n": 6,
+      "section": "BoosterX",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "bxSvjbGkSvk",
+        "start": 643,
+        "end": 838
+      }
+    },
+    {
+      "n": 7,
+      "section": "BoosterX",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "bxSvjbGkSvk",
+        "start": 838,
+        "end": 942
+      }
+    },
+    {
+      "n": 8,
+      "section": "BoosterX",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "bxSvjbGkSvk",
+        "start": 942,
+        "end": 1121
+      }
+    },
+    {
+      "n": 9,
+      "section": "BoosterX",
+      "marks": 2,
+      "type": "MSQ",
+      "topic": "",
+      "video": {
+        "id": "bxSvjbGkSvk",
+        "start": 1121,
+        "end": 1304
+      }
+    },
+    {
+      "n": 10,
+      "section": "BoosterX",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "bxSvjbGkSvk",
+        "start": 1304,
+        "end": 1454
+      }
+    },
+    {
+      "n": 11,
+      "section": "BoosterX",
+      "marks": 1,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "bxSvjbGkSvk",
+        "start": 1454,
+        "end": 1637
+      }
+    },
+    {
+      "n": 12,
+      "section": "BoosterX",
+      "marks": 1,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "bxSvjbGkSvk",
+        "start": 1637,
+        "end": 1857
+      }
+    },
+    {
+      "n": 13,
+      "section": "BoosterX",
+      "marks": 1,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "bxSvjbGkSvk",
+        "start": 1857,
+        "end": 1960
+      }
+    },
+    {
+      "n": 14,
+      "section": "BoosterX",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "bxSvjbGkSvk",
+        "start": 1960,
+        "end": 2268
+      }
+    },
+    {
+      "n": 15,
+      "section": "BoosterX",
+      "marks": 1,
+      "type": "NAT",
+      "topic": "",
+      "video": {
+        "id": "bxSvjbGkSvk",
+        "start": 2268,
+        "end": 2916
+      }
+    },
+    {
+      "n": 16,
+      "section": "BoosterX",
+      "marks": 2,
+      "type": "MSQ",
+      "topic": "",
+      "video": {
+        "id": "bxSvjbGkSvk",
+        "start": 2916,
+        "end": 3468
+      }
+    },
+    {
+      "n": 17,
+      "section": "BoosterX",
+      "marks": 1,
+      "type": "MCQ",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 18,
+      "section": "BoosterX",
+      "marks": 2,
+      "type": "MSQ",
+      "topic": "",
+      "video": null
+    },
+    {
+      "n": 19,
+      "section": "BoosterX",
+      "marks": 1,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "bxSvjbGkSvk",
+        "start": 4433,
+        "end": 4833
+      }
+    },
+    {
+      "n": 20,
+      "section": "BoosterX",
+      "marks": 1,
+      "type": "MSQ",
+      "topic": "",
+      "video": {
+        "id": "bxSvjbGkSvk",
+        "start": 4833,
+        "end": 5076
+      }
+    },
+    {
+      "n": 21,
+      "section": "BoosterX",
+      "marks": 1,
+      "type": "NAT",
+      "topic": "",
+      "video": {
+        "id": "bxSvjbGkSvk",
+        "start": 5076,
+        "end": 5266
+      }
+    },
+    {
+      "n": 22,
+      "section": "BoosterX",
+      "marks": 1,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "bxSvjbGkSvk",
+        "start": 5266,
+        "end": 5733
+      }
+    },
+    {
+      "n": 23,
+      "section": "BoosterX",
+      "marks": 1,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "bxSvjbGkSvk",
+        "start": 5733,
+        "end": 6144
+      }
+    },
+    {
+      "n": 24,
+      "section": "BoosterX",
+      "marks": 2,
+      "type": "NAT",
+      "topic": "",
+      "video": {
+        "id": "bxSvjbGkSvk",
+        "start": 6144,
+        "end": 6534
+      }
+    },
+    {
+      "n": 25,
+      "section": "BoosterX",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "bxSvjbGkSvk",
+        "start": 6534,
+        "end": 7308
+      }
+    },
+    {
+      "n": 26,
+      "section": "BoosterX",
+      "marks": 1,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "bxSvjbGkSvk",
+        "start": 7308,
+        "end": 7507
+      }
+    },
+    {
+      "n": 27,
+      "section": "BoosterX",
+      "marks": 1,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "bxSvjbGkSvk",
+        "start": 7507,
+        "end": 7616
+      }
+    },
+    {
+      "n": 28,
+      "section": "BoosterX",
+      "marks": 1,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "bxSvjbGkSvk",
+        "start": 7616,
+        "end": 7684
+      }
+    },
+    {
+      "n": 29,
+      "section": "BoosterX",
+      "marks": 2,
+      "type": "MSQ",
+      "topic": "",
+      "video": {
+        "id": "bxSvjbGkSvk",
+        "start": 7684,
+        "end": 7845
+      }
+    },
+    {
+      "n": 30,
+      "section": "BoosterX",
+      "marks": 1,
+      "type": "NAT",
+      "topic": "",
+      "video": {
+        "id": "bxSvjbGkSvk",
+        "start": 7845,
+        "end": 7997
+      }
+    },
+    {
+      "n": 31,
+      "section": "BoosterX",
+      "marks": 1,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "bxSvjbGkSvk",
+        "start": 7997,
+        "end": 8153
+      }
+    },
+    {
+      "n": 32,
+      "section": "BoosterX",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "bxSvjbGkSvk",
+        "start": 8153,
+        "end": 8535
+      }
+    },
+    {
+      "n": 33,
+      "section": "BoosterX",
+      "marks": 1,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "bxSvjbGkSvk",
+        "start": 8535,
+        "end": 8727
+      }
+    },
+    {
+      "n": 34,
+      "section": "BoosterX",
+      "marks": 1,
+      "type": "NAT",
+      "topic": "",
+      "video": {
+        "id": "bxSvjbGkSvk",
+        "start": 8727,
+        "end": 8831
+      }
+    },
+    {
+      "n": 35,
+      "section": "BoosterX",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "bxSvjbGkSvk",
+        "start": 8831,
+        "end": 9088
+      }
+    },
+    {
+      "n": 36,
+      "section": "BoosterX",
+      "marks": 1,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "bxSvjbGkSvk",
+        "start": 9088,
+        "end": 9146
+      }
+    },
+    {
+      "n": 37,
+      "section": "BoosterX",
+      "marks": 2,
+      "type": "MSQ",
+      "topic": "",
+      "video": {
+        "id": "bxSvjbGkSvk",
+        "start": 9146,
+        "end": 9967
+      }
+    },
+    {
+      "n": 38,
+      "section": "BoosterX",
+      "marks": 2,
+      "type": "MSQ",
+      "topic": "",
+      "video": {
+        "id": "bxSvjbGkSvk",
+        "start": 9967,
+        "end": 10567
+      }
+    },
+    {
+      "n": 39,
+      "section": "BoosterX",
+      "marks": 1,
+      "type": "NAT",
+      "topic": "",
+      "video": {
+        "id": "bxSvjbGkSvk",
+        "start": 10567,
+        "end": 10840
+      }
+    },
+    {
+      "n": 40,
+      "section": "BoosterX",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "bxSvjbGkSvk",
+        "start": 10840,
+        "end": 11185
+      }
+    },
+    {
+      "n": 41,
+      "section": "BoosterX",
+      "marks": 2,
+      "type": "MSQ",
+      "topic": "",
+      "video": {
+        "id": "bxSvjbGkSvk",
+        "start": 11185,
+        "end": 12516
+      }
+    },
+    {
+      "n": 42,
+      "section": "BoosterX",
+      "marks": 2,
+      "type": "MSQ",
+      "topic": "",
+      "video": {
+        "id": "bxSvjbGkSvk",
+        "start": 12516,
+        "end": 12812
+      }
+    },
+    {
+      "n": 43,
+      "section": "BoosterX",
+      "marks": 2,
+      "type": "NAT",
+      "topic": "",
+      "video": {
+        "id": "bxSvjbGkSvk",
+        "start": 12812,
+        "end": 12944
+      }
+    },
+    {
+      "n": 44,
+      "section": "BoosterX",
+      "marks": 2,
+      "type": "MSQ",
+      "topic": "",
+      "video": {
+        "id": "bxSvjbGkSvk",
+        "start": 12944,
+        "end": 13666
+      }
+    },
+    {
+      "n": 45,
+      "section": "BoosterX",
+      "marks": 2,
+      "type": "NAT",
+      "topic": "",
+      "video": {
+        "id": "bxSvjbGkSvk",
+        "start": 13666,
+        "end": 14081
+      }
+    },
+    {
+      "n": 46,
+      "section": "BoosterX",
+      "marks": 2,
+      "type": "NAT",
+      "topic": "",
+      "video": {
+        "id": "bxSvjbGkSvk",
+        "start": 14081,
+        "end": 14345
+      }
+    },
+    {
+      "n": 47,
+      "section": "BoosterX",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "bxSvjbGkSvk",
+        "start": 14345,
+        "end": 14680
+      }
+    },
+    {
+      "n": 48,
+      "section": "BoosterX",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "bxSvjbGkSvk",
+        "start": 14680,
+        "end": 15150
+      }
+    },
+    {
+      "n": 49,
+      "section": "BoosterX",
+      "marks": 2,
+      "type": "NAT",
+      "topic": "",
+      "video": {
+        "id": "bxSvjbGkSvk",
+        "start": 15150,
+        "end": 15740
+      }
+    },
+    {
+      "n": 50,
+      "section": "BoosterX",
+      "marks": 2,
+      "type": "MSQ",
+      "topic": "",
+      "video": {
+        "id": "bxSvjbGkSvk",
+        "start": 15740,
+        "end": 16060
+      }
+    },
+    {
+      "n": 51,
+      "section": "BoosterX",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "bxSvjbGkSvk",
+        "start": 16060,
+        "end": 16380
+      }
+    },
+    {
+      "n": 52,
+      "section": "BoosterX",
+      "marks": 1,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "bxSvjbGkSvk",
+        "start": 16380,
+        "end": 16679
+      }
+    },
+    {
+      "n": 53,
+      "section": "BoosterX",
+      "marks": 2,
+      "type": "MSQ",
+      "topic": "",
+      "video": {
+        "id": "bxSvjbGkSvk",
+        "start": 16679,
+        "end": 16992
+      }
+    },
+    {
+      "n": 54,
+      "section": "BoosterX",
+      "marks": 1,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "bxSvjbGkSvk",
+        "start": 16992,
+        "end": 17428
+      }
+    },
+    {
+      "n": 55,
+      "section": "BoosterX",
+      "marks": 2,
+      "type": "MSQ",
+      "topic": "",
+      "video": {
+        "id": "bxSvjbGkSvk",
+        "start": 17428,
+        "end": 18170
+      }
+    },
+    {
+      "n": 56,
+      "section": "BoosterX",
+      "marks": 1,
+      "type": "NAT",
+      "topic": "",
+      "video": {
+        "id": "bxSvjbGkSvk",
+        "start": 18170,
+        "end": 18296
+      }
+    },
+    {
+      "n": 57,
+      "section": "BoosterX",
+      "marks": 2,
+      "type": "NAT",
+      "topic": "",
+      "video": {
+        "id": "bxSvjbGkSvk",
+        "start": 18296,
+        "end": 18615
+      }
+    },
+    {
+      "n": 58,
+      "section": "BoosterX",
+      "marks": 2,
+      "type": "MSQ",
+      "topic": "",
+      "video": {
+        "id": "bxSvjbGkSvk",
+        "start": 18615,
+        "end": 18889
+      }
+    },
+    {
+      "n": 59,
+      "section": "BoosterX",
+      "marks": 1,
+      "type": "NAT",
+      "topic": "",
+      "video": {
+        "id": "bxSvjbGkSvk",
+        "start": 18889,
+        "end": 19082
+      }
+    },
+    {
+      "n": 60,
+      "section": "BoosterX",
+      "marks": 1,
+      "type": "NAT",
+      "topic": "",
+      "video": {
+        "id": "bxSvjbGkSvk",
+        "start": 19082,
+        "end": 19158
+      }
+    },
+    {
+      "n": 61,
+      "section": "BoosterX",
+      "marks": 1,
+      "type": "MSQ",
+      "topic": "",
+      "video": {
+        "id": "bxSvjbGkSvk",
+        "start": 19158,
+        "end": 19311
+      }
+    },
+    {
+      "n": 62,
+      "section": "BoosterX",
+      "marks": 2,
+      "type": "MSQ",
+      "topic": "",
+      "video": {
+        "id": "bxSvjbGkSvk",
+        "start": 19311,
+        "end": 19683
+      }
+    },
+    {
+      "n": 63,
+      "section": "BoosterX",
+      "marks": 2,
+      "type": "MSQ",
+      "topic": "",
+      "video": {
+        "id": "bxSvjbGkSvk",
+        "start": 19683,
+        "end": 19974
+      }
+    },
+    {
+      "n": 64,
+      "section": "BoosterX",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "bxSvjbGkSvk",
+        "start": 19974,
+        "end": 20243
+      }
+    },
+    {
+      "n": 65,
+      "section": "BoosterX",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "bxSvjbGkSvk",
+        "start": 20243,
+        "end": 20448
+      }
+    }
+  ]
+}

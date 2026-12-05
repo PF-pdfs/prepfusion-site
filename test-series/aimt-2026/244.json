@@ -1,0 +1,788 @@
+{
+  "testId": 244,
+  "series": "aimt-2026",
+  "title": "ReplicaX EC",
+  "branch": "EC",
+  "questions": [
+    {
+      "n": 1,
+      "section": "Aptitude",
+      "marks": 1,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 85,
+        "end": 179
+      }
+    },
+    {
+      "n": 2,
+      "section": "Aptitude",
+      "marks": 1,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 179,
+        "end": 280
+      }
+    },
+    {
+      "n": 3,
+      "section": "Aptitude",
+      "marks": 1,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 280,
+        "end": 531
+      }
+    },
+    {
+      "n": 4,
+      "section": "Aptitude",
+      "marks": 1,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 531,
+        "end": 961
+      }
+    },
+    {
+      "n": 5,
+      "section": "Aptitude",
+      "marks": 1,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 961,
+        "end": 1134
+      }
+    },
+    {
+      "n": 6,
+      "section": "Aptitude",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 1134,
+        "end": 1534
+      }
+    },
+    {
+      "n": 7,
+      "section": "Aptitude",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 1534,
+        "end": 2033
+      }
+    },
+    {
+      "n": 8,
+      "section": "Aptitude",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 2033,
+        "end": 2248
+      }
+    },
+    {
+      "n": 9,
+      "section": "Aptitude",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 2248,
+        "end": 2488
+      }
+    },
+    {
+      "n": 10,
+      "section": "Aptitude",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 2488,
+        "end": 2724
+      }
+    },
+    {
+      "n": 11,
+      "section": "Technical",
+      "marks": 2,
+      "type": "MSQ",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 2724,
+        "end": 3201
+      }
+    },
+    {
+      "n": 12,
+      "section": "Technical",
+      "marks": 1,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 3201,
+        "end": 3290
+      }
+    },
+    {
+      "n": 13,
+      "section": "Technical",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 3290,
+        "end": 3566
+      }
+    },
+    {
+      "n": 14,
+      "section": "Technical",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 3566,
+        "end": 3797
+      }
+    },
+    {
+      "n": 15,
+      "section": "Technical",
+      "marks": 1,
+      "type": "NAT",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 3797,
+        "end": 3871
+      }
+    },
+    {
+      "n": 16,
+      "section": "Technical",
+      "marks": 1,
+      "type": "MSQ",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 3871,
+        "end": 4003
+      }
+    },
+    {
+      "n": 17,
+      "section": "Technical",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 4003,
+        "end": 4255
+      }
+    },
+    {
+      "n": 18,
+      "section": "Technical",
+      "marks": 1,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 4255,
+        "end": 4397
+      }
+    },
+    {
+      "n": 19,
+      "section": "Technical",
+      "marks": 1,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 4397,
+        "end": 4442
+      }
+    },
+    {
+      "n": 20,
+      "section": "Technical",
+      "marks": 2,
+      "type": "NAT",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 4442,
+        "end": 4834
+      }
+    },
+    {
+      "n": 21,
+      "section": "Technical",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 4834,
+        "end": 5403
+      }
+    },
+    {
+      "n": 22,
+      "section": "Technical",
+      "marks": 1,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 5403,
+        "end": 5546
+      }
+    },
+    {
+      "n": 23,
+      "section": "Technical",
+      "marks": 1,
+      "type": "NAT",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 5546,
+        "end": 5669
+      }
+    },
+    {
+      "n": 24,
+      "section": "Technical",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 5669,
+        "end": 5853
+      }
+    },
+    {
+      "n": 25,
+      "section": "Technical",
+      "marks": 1,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 5853,
+        "end": 5976
+      }
+    },
+    {
+      "n": 26,
+      "section": "Technical",
+      "marks": 1,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 5976,
+        "end": 6099
+      }
+    },
+    {
+      "n": 27,
+      "section": "Technical",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 6099,
+        "end": 6348
+      }
+    },
+    {
+      "n": 28,
+      "section": "Technical",
+      "marks": 2,
+      "type": "MSQ",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 6348,
+        "end": 7133
+      }
+    },
+    {
+      "n": 29,
+      "section": "Technical",
+      "marks": 1,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 7133,
+        "end": 7268
+      }
+    },
+    {
+      "n": 30,
+      "section": "Technical",
+      "marks": 1,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 7268,
+        "end": 8093
+      }
+    },
+    {
+      "n": 31,
+      "section": "Technical",
+      "marks": 1,
+      "type": "NAT",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 8093,
+        "end": 8518
+      }
+    },
+    {
+      "n": 32,
+      "section": "Technical",
+      "marks": 1,
+      "type": "NAT",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 8518,
+        "end": 8685
+      }
+    },
+    {
+      "n": 33,
+      "section": "Technical",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 8685,
+        "end": 8943
+      }
+    },
+    {
+      "n": 34,
+      "section": "Technical",
+      "marks": 1,
+      "type": "MSQ",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 8943,
+        "end": 9101
+      }
+    },
+    {
+      "n": 35,
+      "section": "Technical",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 9101,
+        "end": 9480
+      }
+    },
+    {
+      "n": 36,
+      "section": "Technical",
+      "marks": 1,
+      "type": "MSQ",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 9480,
+        "end": 9576
+      }
+    },
+    {
+      "n": 37,
+      "section": "Technical",
+      "marks": 1,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 9576,
+        "end": 9621
+      }
+    },
+    {
+      "n": 38,
+      "section": "Technical",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 9621,
+        "end": 9898
+      }
+    },
+    {
+      "n": 39,
+      "section": "Technical",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 9898,
+        "end": 10279
+      }
+    },
+    {
+      "n": 40,
+      "section": "Technical",
+      "marks": 1,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 10279,
+        "end": 10383
+      }
+    },
+    {
+      "n": 41,
+      "section": "Technical",
+      "marks": 1,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 10383,
+        "end": 10516
+      }
+    },
+    {
+      "n": 42,
+      "section": "Technical",
+      "marks": 1,
+      "type": "NAT",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 10516,
+        "end": 10637
+      }
+    },
+    {
+      "n": 43,
+      "section": "Technical",
+      "marks": 1,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 10637,
+        "end": 10907
+      }
+    },
+    {
+      "n": 44,
+      "section": "Technical",
+      "marks": 2,
+      "type": "NAT",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 10907,
+        "end": 11396
+      }
+    },
+    {
+      "n": 45,
+      "section": "Technical",
+      "marks": 2,
+      "type": "NAT",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 11396,
+        "end": 11864
+      }
+    },
+    {
+      "n": 46,
+      "section": "Technical",
+      "marks": 2,
+      "type": "NAT",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 11864,
+        "end": 12481
+      }
+    },
+    {
+      "n": 47,
+      "section": "Technical",
+      "marks": 1,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 12481,
+        "end": 12708
+      }
+    },
+    {
+      "n": 48,
+      "section": "Technical",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 12708,
+        "end": 12881
+      }
+    },
+    {
+      "n": 49,
+      "section": "Technical",
+      "marks": 1,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 12881,
+        "end": 13086
+      }
+    },
+    {
+      "n": 50,
+      "section": "Technical",
+      "marks": 2,
+      "type": "MSQ",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 13086,
+        "end": 13611
+      }
+    },
+    {
+      "n": 51,
+      "section": "Technical",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 13611,
+        "end": 13855
+      }
+    },
+    {
+      "n": 52,
+      "section": "Technical",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 13855,
+        "end": 14016
+      }
+    },
+    {
+      "n": 53,
+      "section": "Technical",
+      "marks": 1,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 14016,
+        "end": 14166
+      }
+    },
+    {
+      "n": 54,
+      "section": "Technical",
+      "marks": 1,
+      "type": "NAT",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 14166,
+        "end": 14303
+      }
+    },
+    {
+      "n": 55,
+      "section": "Technical",
+      "marks": 2,
+      "type": "MSQ",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 14303,
+        "end": 14684
+      }
+    },
+    {
+      "n": 56,
+      "section": "Technical",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 14684,
+        "end": 14862
+      }
+    },
+    {
+      "n": 57,
+      "section": "Technical",
+      "marks": 1,
+      "type": "NAT",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 14862,
+        "end": 15124
+      }
+    },
+    {
+      "n": 58,
+      "section": "Technical",
+      "marks": 2,
+      "type": "NAT",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 15124,
+        "end": 15445
+      }
+    },
+    {
+      "n": 59,
+      "section": "Technical",
+      "marks": 2,
+      "type": "MSQ",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 15445,
+        "end": 16057
+      }
+    },
+    {
+      "n": 60,
+      "section": "Technical",
+      "marks": 2,
+      "type": "MSQ",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 16057,
+        "end": 16385
+      }
+    },
+    {
+      "n": 61,
+      "section": "Technical",
+      "marks": 2,
+      "type": "MSQ",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 16385,
+        "end": 17333
+      }
+    },
+    {
+      "n": 62,
+      "section": "Technical",
+      "marks": 2,
+      "type": "MCQ",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 17333,
+        "end": 17451
+      }
+    },
+    {
+      "n": 63,
+      "section": "Technical",
+      "marks": 2,
+      "type": "MSQ",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 17451,
+        "end": 17644
+      }
+    },
+    {
+      "n": 64,
+      "section": "Technical",
+      "marks": 2,
+      "type": "NAT",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 17644,
+        "end": 17845
+      }
+    },
+    {
+      "n": 65,
+      "section": "Technical",
+      "marks": 2,
+      "type": "NAT",
+      "topic": "",
+      "video": {
+        "id": "JssDvFT4WSY",
+        "start": 17845,
+        "end": 19326
+      }
+    }
+  ]
+}

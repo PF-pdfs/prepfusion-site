@@ -6,7 +6,8 @@
       "same_origin": true,
       "size_bytes": 217987079,
       "tag": "pdf-nexusx_v1",
-      "target_dir": "NexusX/Questions"
+      "target_dir": "NexusX/Questions",
+      "version": "c0ea05e123dc"
     }
   },
   "pdf-nexusx_v2": {
@@ -16,7 +17,8 @@
       "same_origin": true,
       "size_bytes": 121570416,
       "tag": "pdf-nexusx_v2",
-      "target_dir": "NexusX/Questions"
+      "target_dir": "NexusX/Questions",
+      "version": "212c56b343d5"
     }
   },
   "pdf-powerx": {
@@ -26,7 +28,8 @@
       "same_origin": true,
       "size_bytes": 117681797,
       "tag": "pdf-powerx",
-      "target_dir": "PowerX/Questions"
+      "target_dir": "PowerX/Questions",
+      "version": "067a84dddbef"
     }
   }
 }
