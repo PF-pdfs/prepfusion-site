@@ -4,10 +4,10 @@
       "download_url": "https://pyq.prepfusion.in/pdf/dl/pdf-nexusx_v1/nexusx_v1.pdf",
       "reader_relpath": "dl/pdf-nexusx_v1/nexusx_v1.pdf",
       "same_origin": true,
-      "size_bytes": 217987079,
+      "size_bytes": 217987745,
       "tag": "pdf-nexusx_v1",
       "target_dir": "NexusX/Questions",
-      "version": "c0ea05e123dc"
+      "version": "2c7266c66975"
     }
   },
   "pdf-nexusx_v2": {
@@ -15,10 +15,10 @@
       "download_url": "https://pyq.prepfusion.in/pdf/dl/pdf-nexusx_v2/nexusx_v2.pdf",
       "reader_relpath": "dl/pdf-nexusx_v2/nexusx_v2.pdf",
       "same_origin": true,
-      "size_bytes": 121570416,
+      "size_bytes": 120994539,
       "tag": "pdf-nexusx_v2",
       "target_dir": "NexusX/Questions",
-      "version": "212c56b343d5"
+      "version": "0eedd5c8abf7"
     }
   },
   "pdf-powerx": {
@@ -26,10 +26,10 @@
       "download_url": "https://pyq.prepfusion.in/pdf/dl/pdf-powerx/powerx.pdf",
       "reader_relpath": "dl/pdf-powerx/powerx.pdf",
       "same_origin": true,
-      "size_bytes": 117681797,
+      "size_bytes": 117679816,
       "tag": "pdf-powerx",
       "target_dir": "PowerX/Questions",
-      "version": "067a84dddbef"
+      "version": "1035ea3a1857"
     }
   }
 }
